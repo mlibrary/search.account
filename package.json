@@ -5,9 +5,9 @@
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "esbuild": "^0.28.2",
-    "eslint": "^10.13.0",
-    "globals": "^17.13.0",
-    "sass": "^1.107.0"
+    "eslint": "^10.16.0",
+    "globals": "^17.14.0",
+    "sass": "^1.108.2"
   },
   "scripts": {
     "build": "npm run build-css && npm run build-js",
